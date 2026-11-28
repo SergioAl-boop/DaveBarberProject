@@ -1,16 +1,77 @@
-# React + Vite
+# Dave Barber Studio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada para la gestión integral de una barbería, permitiendo administrar reservas, servicios, productos, clientes y notificaciones.
 
-Currently, two official plugins are available:
+## Descripción
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Dave Barber Studio es una Progressive Web App (PWA) que facilita la gestión de citas y servicios de barbería mediante una interfaz moderna y accesible desde cualquier dispositivo.
 
-## React Compiler
+## Características
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Gestión de reservas
+- Panel de administración
+- Gestión de clientes
+- Gestión de productos
+- Gestión de servicios
+- Notificaciones push con OneSignal
+- Autenticación de usuarios
+- Base de datos en Supabase
+- Progressive Web App (PWA)
 
-## Expanding the ESLint configuration
+## Tecnologías utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- Supabase
+- OneSignal
+- GitHub Actions
+- Cloudflare Pages
+- CSS3
+
+## Instalación
+
+Clonar repositorio:
+
+```bash
+git clone https://github.com/SergioAl-boop/DaveBarberProject.git
+```
+
+Instalar dependencias:
+
+```bash
+npm install
+```
+
+Ejecutar proyecto:
+
+```bash
+npm run dev
+```
+
+## Variables de entorno
+
+Crear un archivo `.env` con:
+
+```env
+VITE_SUPABASE_URL=
+VITE_SUPABASE_ANON_KEY=
+VITE_VAPID_PUBLIC_KEY=
+```
+
+## Integración Continua
+
+El proyecto utiliza GitHub Actions para:
+
+- Instalación automática de dependencias
+- Compilación automática
+- Validación de cambios mediante Pull Requests
+
+## Despliegue
+
+Frontend desplegado mediante Cloudflare Pages.
+
+Backend, autenticación y base de datos gestionados mediante Supabase.
+
+## Autor
+
+Sergio Alberto Navarro Gaspar
