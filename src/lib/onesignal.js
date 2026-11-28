@@ -4,7 +4,6 @@ let sdkListo = false;
 let iniciando = false;
 
 export async function iniciarOneSignal(userId) {
-  
   if (
     window.location.hostname === "localhost" ||
     window.location.hostname === "127.0.0.1"
@@ -15,14 +14,21 @@ export async function iniciarOneSignal(userId) {
   try {
     if (!sdkListo && !iniciando) {
       iniciando = true;
+
       await OneSignal.init({
         appId: "536a8a74-604b-408d-967d-0c0d34793756",
-        serviceWorkerParam: { scope: "/DaveBarberProject/" },
-        serviceWorkerPath: "/DaveBarberProject/OneSignalSDKWorker.js",
+
+        serviceWorkerParam: {
+          scope: "/",
+        },
+
+        serviceWorkerPath: "/OneSignalSDKWorker.js",
+
         notifyButton: {
           enable: false,
         },
       });
+
       sdkListo = true;
       iniciando = false;
     }
