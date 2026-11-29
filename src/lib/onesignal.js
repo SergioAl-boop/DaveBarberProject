@@ -50,4 +50,4 @@ export async function logoutOneSignal() {
   } catch (error) {
     console.error("Error cerrando sesión en OneSignal:", error);
   }
-}
+} 
