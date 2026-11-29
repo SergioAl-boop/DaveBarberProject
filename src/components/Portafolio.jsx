@@ -23,6 +23,8 @@ export default function Portafolio() {
       });
   }, []);
 
+
+
   const visibles =
   filtro === "todos"
     ? cortes

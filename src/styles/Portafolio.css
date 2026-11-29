@@ -131,8 +131,4 @@
     grid-column: auto;
     grid-row: auto;
   }
-
-  .corte {
-    min-height: 0; 
-  }
 }
