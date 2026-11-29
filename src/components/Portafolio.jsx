@@ -24,7 +24,11 @@ export default function Portafolio() {
   }, []);
 
   const visibles =
-    filtro === "todos" ? cortes : cortes.filter((c) => c.categoria === filtro);
+  filtro === "todos"
+    ? cortes
+    : cortes.filter(
+        (c) => c.categoria?.toLowerCase() === filtro.toLowerCase()
+      );
 
   return (
     <section className="portafolio">
